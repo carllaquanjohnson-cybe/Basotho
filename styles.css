@@ -1,0 +1,118 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: whitesmoke;
+  color: grey;
+  
+}
+
+header {
+  background: blueviolet;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: color 0.10s;
+}
+
+nav ul li a:hover {
+  color: yellowgreen;
+}
+ 
+.fullforcce {
+  background-image: url(fullforcce.jpg);
+  height: 100vh;
+  background-repeat:no repeat;
+  background-size: cover;
+}
+
+.fullforcce-content{
+  padding:150px;
+}
+
+.fullforcce-content h1{
+   font-family: Arial, sans-serif;
+  background: whitesmoke;
+  color: grey;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.card {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px black;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  max-width: 100%;
+  border-radius: 5px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+  padding: 1rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px black;
+}
+
+form label {
+  margin-top: 10px;
+}
+
+form input, form textarea, form button {
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid white;
+  border-radius: 5px;
+}
+
+form button {
+  background: #004d40;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background 0.3s;
+}
+
+form button:hover {
+  background: skyblue;
+}
+
+footer {
+  background: skyblue;
+  color: white;
+  text-align: center; 
+  padding: 1rem;
+  margin-top: 20px;
+}
